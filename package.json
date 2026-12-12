@@ -1,0 +1,60 @@
+{
+  "name": "@JSH-BITSAE/dsh-conversation-tools",
+  "version": "0.4.1",
+  "description": "对话内容工具：会话轮次视图 + 本会话 Ctrl+F 搜索 + 跨工作区全局搜索，点击结果直接跳到目标轮次。",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "conversation",
+    "search",
+    "turn-view",
+    "web-ui"
+  ],
+  "author": "JSH-BITSAE",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JSH-BITSAE/dsh-conversation-tools.git"
+  },
+  "homepage": "https://github.com/JSH-BITSAE/dsh-conversation-tools#readme",
+  "bugs": {
+    "url": "https://github.com/JSH-BITSAE/dsh-conversation-tools/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer"
+      ]
+    },
+    "engines": {
+      "dsh": ">=0.2.2-rc.3"
+    }
+  }
+}
