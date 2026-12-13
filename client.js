@@ -1,10 +1,10 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-conversation-tools',
+  id: '@JSH-BITSAE/dsh-conversation-tools',
   factory(require) {
     const React = require('react')
     const h = React.createElement
 
-    const ID = '@local/dsh-conversation-tools'
+    const ID = '@JSH-BITSAE/dsh-conversation-tools'
     const NS = 'conversationTools'
     const VIEW_ID = 'conversation-tools'
     const PANEL_ID = 'conversation-tools'
