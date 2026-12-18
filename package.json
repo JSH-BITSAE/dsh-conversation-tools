@@ -1,6 +1,6 @@
 {
   "name": "@JSH-BITSAE/dsh-conversation-tools",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "对话内容工具：会话轮次视图 + 本会话 Ctrl+F 搜索 + 跨工作区全局搜索，点击结果直接跳到目标轮次。",
   "type": "module",
   "main": "./index.js",
@@ -54,7 +54,7 @@
       ]
     },
     "engines": {
-      "dsh": ">=0.2.2-rc.3"
+      "dsh": ">=0.3.0-0"
     }
   }
 }
